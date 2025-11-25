@@ -1,0 +1,158 @@
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fa;
+    color: #1a1a1a;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 20px;
+    color: #0077b6;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+.nav {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-weight: bold;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+/* Menu Icon */
+.nav-icon {
+    font-size: 25px;
+    cursor: pointer;
+    float: right;
+}
+
+/* Toggle menu using checkbox hack */
+.nav-toggle:checked ~ .nav {
+    display: flex;
+}
+
+/* HERO */
+.hero {
+    padding: 40px 0;
+    background: #e6f4ff;
+}
+
+.hero-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-img {
+    background: #cfe9ff;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 50px 0;
+}
+
+.alt {
+    background: white;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* AVATAR */
+.avatar {
+    width: 60px;
+    height: 60px;
+    background: #d7eeff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a1a1a;
+    color: white;
+    margin-top: 20px;
+}
+
+/* -------------------------
+   RESPONSIVE 
+--------------------------*/
+
+/* Tablet */
+@media (min-width: 700px) {
+
+    /* Hero ngang */
+    .hero-box {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Grid nhiều cột */
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Menu desktop */
+    .nav {
+        display: flex !important;
+        flex-direction: row;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .nav-icon {
+        display: none;
+    }
+}
